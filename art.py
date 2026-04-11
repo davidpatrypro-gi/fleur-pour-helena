@@ -9,7 +9,7 @@ st.title("💐 Le Bouquet Magique d'Helena")
 
 # Personnalisation dans la barre latérale
 color_flower = st.sidebar.color_picker("Couleur principale", "#FF4B4B")
-num_flowers = st.sidebar.slider("Nombre de tulipes dans le bouquet", 1, 15, 7)
+num_flowers = st.sidebar.slider("Nombre de tulipes dans le bouquet", 1, 15, 14)
 
 def draw_single_tulip(ax, x_offset, color, scale, angle):
     # Tige avec une légère inclinaison (angle)
@@ -60,6 +60,6 @@ if st.button('✨ Créer un bouquet pour Helena'):
     st.balloons()
     fig = create_bouquet(num_flowers, color_flower)
     st.pyplot(fig)
-    st.write(f"### Un bouquet de {num_flowers} tulipes pour égayer ta journée, Helena ! ❤️")
+    st.write(f"### Un bouquet de {num_flowers} tulipes pour égayer ta journée, Petit Coeur ! ❤️")
 else:
     st.info("Choisis le nombre de fleurs et clique pour composer le bouquet.")
